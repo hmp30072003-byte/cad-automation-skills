@@ -6,3 +6,4 @@ SOLIDWORKS COM/VBA and parametric CAD automation skills for AI coding agents
 
 | Skill | Track | Description |
 | --- | --- | --- |
+| `solidworks-dfm-cnc-undercut-checker` | `solidworks_cad` | 3-Axis CNC DFM Feature Checker (Tool-Access, Radii & L/D Ratios) |
